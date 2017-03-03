@@ -40,4 +40,4 @@ Remember that it must have this exact name for PyDrive to use it.
 
 ## Running the code
 
-Now in the directory where your "client_secrets.json"  file is located, run `python Pi_Camera.py`  to begin taking video.
+Now in the directory where your "client_secrets.json"  file is located, run `python Pi_Camera.py`  to begin taking video.  Note that the first time your Pi connects to Google Drive, it will open up a browser and request your permission.  This will only happen the first time you run the code; therefore, you can run the code from the cli and avoid the desktop altogether after the first authentication process happens.
