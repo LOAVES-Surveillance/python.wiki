@@ -13,3 +13,5 @@ Connect the ribbon strip of the pi camera to the port.
 Then press the latch in to ensure the ribbon will stay in.
 
 ![pic3](https://cloud.githubusercontent.com/assets/16842488/23540837/034f141a-ffa1-11e6-8965-f8f8f7e3aaed.jpg)
+
+Once plugged in, go to preferences in the Raspberry Pi menu and be sure to 'enable' the pi camera. Afterwards, the light on the camera should
