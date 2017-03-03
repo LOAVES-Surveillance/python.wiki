@@ -4,7 +4,7 @@ You want to be able to upload video to Google Drive. The code in this repository
 
 Starting with a fresh installation of linux remember to run `sudo apt update` and `sudo apt upgrade` to ensure that everything is up to date.  Next you must enable the camera.  You can run `sudo raspi-config` to enable the piCamera, or you can find it in the desktop menu.
 
-Pip is a python package manager.  The package you must download in order to connect to Google Drive is called PyDrive.  To install it use `sudo pip install PyDrive'
+Pip is a python package manager.  The package you must download in order to connect to Google Drive is called PyDrive.  To install it use `sudo pip install PyDrive`
 
 The Pi should be all ready.
 
