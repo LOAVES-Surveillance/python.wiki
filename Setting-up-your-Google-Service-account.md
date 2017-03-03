@@ -37,3 +37,7 @@ Click ‘Download JSON’ on the right side of Client ID to download client_secr
 The downloaded file has all authentication information of your application. Rename the file to “client_secrets.json” and place it in your working directory. 
 
 Remember that it must have this exact name for PyDrive to use it.
+
+## Running the code
+
+Now in the directory where your "client_secrets.json"  file is located, run `python Pi_Camera.py`  to begin taking video.
