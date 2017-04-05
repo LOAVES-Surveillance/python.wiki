@@ -15,8 +15,11 @@ Once inside add these lines of code:
      **#!/bin/sh**
 
      **cd /**
+
      **cd home/pi/LOAVES**
+
      **sudo python Pi_Camera.py**
+
      **cd /**
 
 Now press: **Cntl-X** and  **Return**  to save and exit.
