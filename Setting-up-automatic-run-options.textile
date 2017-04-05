@@ -13,21 +13,28 @@ Once inside add these lines of code:
      **#!/bin/sh**
 
      **cd /**
-cd home/pi/LOAVES
-sudo python Pi_Camera.py
-cd /
+     **cd home/pi/LOAVES**
+     **sudo python Pi_Camera.py**
+     **cd /**
 
+     **Cntl-X**
+     **Return**
 
-**Cntl-X, Return** to save and exit
 
 
 Now on the command line type the following to make our launcher.sh file executable:
 
-**chmod 755 launcher.sh**
+     **chmod 755 launcher.sh**
 
 Now test the launcher.sh file by running it.
 
-**sh launcher.sh**
+     **sh launcher.sh**
 
 This should run your python file and you should see the start up indicator. 
+
+Next we need to edit the crontab file to set up the boot options for this project:
+
+     **sudo crontab -e**
+
+
 
