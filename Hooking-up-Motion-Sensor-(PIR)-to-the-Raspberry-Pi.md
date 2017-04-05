@@ -1,1 +1,1 @@
-In order to connect the PIR sensor you will need to have 3 jumper wires (ribbon cable connectors) to connect the sensor to the GPIO pins on the raspberry pi. 
+![Raspberry Pi version 1](https://github.com/LOAVES-Surveillance/Setup-Pictures/blob/master/rpi-pinout_V1.png?raw=true)In order to connect the PIR sensor you will need to have 3 jumper wires (ribbon cable connectors) to connect the sensor to the GPIO pins on the raspberry pi. 
