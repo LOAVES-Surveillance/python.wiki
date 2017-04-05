@@ -9,9 +9,9 @@ Verify which version of the Raspberry Pi you are running and use the correspondi
 # Raspberry pi version 2 or 3
 ![Raspberry Pi version 2 and 3](https://github.com/LOAVES-Surveillance/Setup-Pictures/blob/master/rpi-pinout_V2.png?raw=true)
 
-**Note all newer models of the raspberry pi will be using the version 2 or 3 diagram**
+** *Note all newer models of the raspberry pi will be using the version 2 or 3 diagram**
 
 # PIR sensor
 ![PIR sensor](https://github.com/LOAVES-Surveillance/Setup-Pictures/blob/master/PIRSensor.jpg?raw=true)
 
-There are only 3 wires you will be working with, VCC or positive, GND or negative, and the signal wire.
+There are only 3 wires you will be working with, VCC (or power), GND (or negative), and the data (or signal) wire.
