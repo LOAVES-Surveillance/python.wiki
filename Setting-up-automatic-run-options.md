@@ -2,19 +2,17 @@ Open a terminal and type (or copy and paste) the following commands:
 
 cd into the working directory of the python file that will run the camera.
 
-**touch launcher.sh**
+     **touch launcher.sh**
 
 Now open the launcher file.
 
-**nano launcher.sh**
+     **nano launcher.sh**
 
 Once inside add these lines of code:
 
-#!/bin/sh
-# launcher.sh
-# navigate to home directory, then to this directory, then execute python script, then back home
+     **#!/bin/sh**
 
-cd /
+     **cd /**
 cd home/pi/LOAVES
 sudo python Pi_Camera.py
 cd /
