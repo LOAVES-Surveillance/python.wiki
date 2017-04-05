@@ -2,15 +2,16 @@ Open a terminal and type (or copy and paste) the following commands:
 
 cd into the working directory of the python file that will run the camera. (I'm assuming /home/pi/LOAVES but this could be different depending on your setup.)
 
+Type in the following command to create a folder to store log files for later.
      **mkdir Logs**
+
+Next type the following command to create the launcher file, that we will use to run our code at startup.
      **touch launcher.sh**
 
 Now open the launcher file.
-
      **nano launcher.sh**
 
 Once inside add these lines of code:
-
      **#!/bin/sh**
 
      **cd /**
@@ -18,31 +19,27 @@ Once inside add these lines of code:
      **sudo python Pi_Camera.py**
      **cd /**
 
-     **Cntl-X**
-     **Return**
-
-
+Now press: **Cntl-X** and  **Return**  to save and exit.
 
 Now on the command line type the following to make our launcher.sh file executable:
-
      **chmod 755 launcher.sh**
 
-Now test the launcher.sh file by running it.
-
+Let's test the launcher.sh file by running it to see if it starts our python code that starts our camera. 
      **sh launcher.sh**
 
 This should run your python file and you should see the start up indicator. 
+Press **Cntl-C** to stop the program.
 
-Next we need to edit the crontab file to set up the boot options for this project:
 
+Next we need to edit the crontab file to set up the boot options for this project:\
      **sudo crontab -e**
 
 Go to the bottom of this file and type:
      **@reboot sh /home/pi/LOAVES/launcher.sh >/home/pi/LOAVES/Logs/cronlog 2>&1**
 
-With this line added to the crontab file, when the Raspberry Pi is booted, it will automatically launch the launcher.sh file we created, and if there are any problems it will create a system log file in the Logs directory. 
+With this line added to the crontab file, when the Raspberry Pi is booted, it will automatically launch the launcher.sh file we created. If there are any problems it will create a system log file in the Logs directory to tell you what problems (if any) it encounters. 
 
+That is all you will need to do in order to get your raspberry pi to boot python programs on start up.
 
 If this guide seems lacking, please check out this one on instructables that may be a bit more clear. 
-
 http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/
