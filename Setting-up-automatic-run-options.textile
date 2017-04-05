@@ -1,7 +1,8 @@
 Open a terminal and type (or copy and paste) the following commands:
 
-cd into the working directory of the python file that will run the camera.
+cd into the working directory of the python file that will run the camera. (I'm assuming /home/pi/LOAVES but this could be different depending on your setup.)
 
+     **mkdir Logs**
      **touch launcher.sh**
 
 Now open the launcher file.
@@ -36,5 +37,12 @@ Next we need to edit the crontab file to set up the boot options for this projec
 
      **sudo crontab -e**
 
+Go to the bottom of this file and type:
+     **@reboot sh /home/pi/LOAVES/launcher.sh >/home/pi/LOAVES/Logs/cronlog 2>&1**
+
+With this line added to the crontab file, when the Raspberry Pi is booted, it will automatically launch the launcher.sh file we created, and if there are any problems it will create a system log file in the Logs directory. 
 
 
+If this guide seems lacking, please check out this one on instructables that may be a bit more clear. 
+
+http://www.instructables.com/id/Raspberry-Pi-Launch-Python-script-on-startup/
